@@ -1,0 +1,66 @@
+/* giscus-dark.css —— 深色毛玻璃主题 */
+html, body { background: transparent !important; }
+main {
+  --color-canvas-default: transparent !important;
+  --color-canvas-overlay: transparent !important;
+  --color-canvas-subtle: rgba(255,255,255,.06) !important;
+  --color-border-default: rgba(255,255,255,.07) !important;
+  --color-border-muted: rgba(255,255,255,.05) !important;
+  --color-btn-border: rgba(255,255,255,.08) !important;
+  --color-primer-shadow-inset: none !important;
+  --border-radius: 14px !important;
+}
+.gsc-comment-box {
+  background: rgba(24,27,32,.55) !important;
+  backdrop-filter: blur(16px) saturate(140%) !important;
+  -webkit-backdrop-filter: blur(16px) saturate(140%) !important;
+  border: 1px solid rgba(255,255,255,.06) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 6px 28px rgba(0,0,0,.35) !important;
+  overflow: hidden;
+}
+.gsc-comment-box textarea,
+.gsc-comment-box .gsc-input,
+.gsc-comment-box input {
+  background: rgba(255,255,255,.06) !important;
+  border: 1px solid rgba(255,255,255,.07) !important;
+  border-radius: 12px !important;
+  outline: none !important;
+  box-shadow: none !important;
+  color: #e6eaf0 !important;
+}
+.gsc-comment-box textarea:focus,
+.gsc-comment-box .gsc-input:focus {
+  border-color: #8db8e8 !important;
+  box-shadow: 0 0 0 3px rgba(141,184,232,.18) !important;
+}
+.gsc-comment-box-tabs {
+  border-bottom: 1px solid rgba(255,255,255,.05) !important;
+  background: transparent !important;
+}
+.gsc-comment-box-tabs button { border-radius: 10px 10px 0 0 !important; color: #9aa6b5 !important; }
+.gsc-comment-box-tabs button[aria-selected="true"] { background: rgba(255,255,255,.06) !important; color: #e6eaf0 !important; }
+.gsc-comment-box-buttons button,
+.gsc-reply-box button,
+.gsc-reactions-button {
+  border-radius: 10px !important;
+  border: 1px solid rgba(255,255,255,.08) !important;
+  background: rgba(255,255,255,.08) !important;
+  box-shadow: none !important;
+  color: #e6eaf0 !important;
+}
+.gsc-comment-box-buttons button:hover,
+.gsc-reply-box button:hover {
+  background: rgba(255,255,255,.14) !important;
+  border-color: rgba(141,184,232,.45) !important;
+}
+.gsc-comment {
+  background: rgba(255,255,255,.05) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  border: 1px solid rgba(255,255,255,.06) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 4px 18px rgba(0,0,0,.25) !important;
+  padding: 16px !important;
+  margin-bottom: 14px !important;
+}
